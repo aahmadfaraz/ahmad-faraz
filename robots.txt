@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aahmadfaraz.github.io/ahmad-faraz/sitemap.xml
