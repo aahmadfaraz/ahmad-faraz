@@ -16,11 +16,15 @@ export const GALLERIES = {
   },
   ondemand: {
     label: 'OnDemand app screens',
-    shots: shots('ondemand-store', [
-      'OnDemand sign-in screen',
-      'OnDemand chat: what would you like to build?',
-      'OnDemand home with analytics and new chat',
-      'OnDemand agent marketplace',
+    ratio: 2622 / 1206,
+    shots: shots('ondemand', [
+      'OnDemand home: what would you like to build, with chats, projects, knowledge, artifacts, workflows and marketplace',
+      'OnDemand chat: one prompt to clear your inbox',
+      'Reasoning effort control: low, medium, high',
+      'A streamed answer with a generated budget chart',
+      'Model picker: Gemini, Grok, Claude, GPT and DeepSeek models',
+      'Marketplace connectors: Vercel, Notion, Hugging Face, X, LinkedIn, Zoho Calendar',
+      'OnDemand home in Arabic, right to left',
     ]),
   },
   paraiso: {

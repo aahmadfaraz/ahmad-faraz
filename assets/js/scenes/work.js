@@ -22,7 +22,10 @@ function initGallery(el) {
     img.decoding = 'async';
     img.width = 600;
     img.height = Math.round(600 * (g.ratio || 1600 / 739));
-    img.dataset.src = s.src;
+    img.loading = 'lazy';
+    img.addEventListener('load', () => img.classList.add('is-ready'), { once: true });
+    img.src = s.src;
+    if (img.complete && img.naturalWidth) img.classList.add('is-ready');
     if (i === 0) img.classList.add('is-on');
     el.appendChild(img);
     return img;
@@ -33,7 +36,7 @@ function initGallery(el) {
   dots.innerHTML = imgs.map((_, i) => `<i class="${i ? '' : 'is-on'}"></i>`).join('');
   el.appendChild(dots);
   let idx = 0; let loaded = false; let visible = false; let timer = 0; let paused = false;
-  const load = () => { if (loaded) return; loaded = true; imgs.forEach((im) => { im.src = im.dataset.src; }); };
+  const load = () => { if (loaded) return; loaded = true; imgs.forEach((im) => { im.loading = 'eager'; }); };
   const show = (i) => {
     idx = (i + imgs.length) % imgs.length;
     imgs.forEach((im, k) => im.classList.toggle('is-on', k === idx));
