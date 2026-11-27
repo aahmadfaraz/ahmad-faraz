@@ -263,7 +263,7 @@
       <button class="frame__hole" type="button" data-cursor="Enter v3.0"><span class="frame__next">v3.0 · 2023</span><span class="sr-only">Go to version 3.0</span></button>
     </article>
 
-    <article class="frame" data-theme="dark" style="--bg:#34322D;--fg:#EDEAE3;--mut:#B5AFA3">
+    <article class="frame" data-theme="dark" style="--bg:#5B4E40;--fg:#F1ECE3;--mut:#D3C7B6">
       <div class="frame__body">
         <p class="frame__v">v3.0<span class="frame__v2">→ v3.5</span></p>
         <p class="frame__date">Aug 2023 → Aug 2024 · 1 yr 1 mo</p>
@@ -281,7 +281,7 @@
       <button class="frame__hole" type="button" data-cursor="Enter v4.0"><span class="frame__next">v4.0 · 2024</span><span class="sr-only">Go to version 4.0</span></button>
     </article>
 
-    <article class="frame" data-theme="dark" style="--bg:#161615;--fg:#EDEAE3;--mut:#A7A196">
+    <article class="frame" data-theme="dark" style="--bg:#1E1B18;--fg:#EDEAE3;--mut:#AFA79A">
       <div class="frame__body">
         <p class="frame__v">v4.0<span class="frame__v2 frame__live">live</span></p>
         <p class="frame__date">Jun 2024 → now</p>
@@ -332,23 +332,11 @@
     <div class="merge" data-merge>
       <div class="merge__goo" aria-hidden="true"><span class="merge__body" data-body="a"></span><span class="merge__body" data-body="b"></span></div>
       <div class="merge__phone" data-phone="a" data-cursor="Drag">
-        <div class="merge__screen merge__screen--code"><p class="merge__lang">Swift</p><pre><code><b>struct</b> StudyView: View {
-  @State <b>var</b> notes = [Note]()
-  <b>var</b> body: some View {
-    List(notes) { NoteRow($0) }
-      .task { notes = <b>await</b> api.notes() }
-  }
-}</code></pre></div>
+        <div class="merge__screen merge__screen--code"><p class="merge__lang">StudyView.swift</p><pre><code><span class="l"><b>import</b> SwiftUI</span><span class="l"> </span><span class="l"><b>struct</b> Note: Identifiable {</span><span class="l">  <b>let</b> id: UUID</span><span class="l">  <b>let</b> title: String</span><span class="l">}</span><span class="l"> </span><span class="l">@MainActor</span><span class="l"><b>final</b> <b>class</b> StudyModel:</span><span class="l">  ObservableObject {</span><span class="l">  @Published <b>var</b> notes = [Note]()</span><span class="l">  <b>func</b> load() <b>async</b> {</span><span class="l">    notes = <b>await</b> api.notes()</span><span class="l">  }</span><span class="l">}</span><span class="l"> </span><span class="l"><b>struct</b> StudyView: View {</span><span class="l">  @StateObject <b>var</b> m = StudyModel()</span><span class="l">  <b>var</b> body: <b>some</b> View {</span><span class="l">    List(m.notes) { NoteRow($0) }</span><span class="l">      .task { <b>await</b> m.load() }</span><span class="l">  }</span><span class="l">}</span></code></pre></div>
         <p class="merge__tag">iOS</p>
       </div>
       <div class="merge__phone" data-phone="b" data-cursor="Drag">
-        <div class="merge__screen merge__screen--code"><p class="merge__lang">Kotlin</p><pre><code>@Composable
-<b>fun</b> StudyScreen(vm: StudyVM) {
-  <b>val</b> notes <b>by</b> vm.notes.collectAsState()
-  LazyColumn {
-    items(notes) { NoteRow(it) }
-  }
-}</code></pre></div>
+        <div class="merge__screen merge__screen--code"><p class="merge__lang">StudyScreen.kt</p><pre><code><span class="l"><b>package</b> app.study</span><span class="l"> </span><span class="l"><b>data</b> <b>class</b> Note(</span><span class="l">  <b>val</b> id: String,</span><span class="l">  <b>val</b> title: String,</span><span class="l">)</span><span class="l"> </span><span class="l"><b>class</b> StudyVM(</span><span class="l">  <b>private</b> <b>val</b> api: Api,</span><span class="l">) : ViewModel() {</span><span class="l">  <b>val</b> notes =</span><span class="l">    MutableStateFlow(listOf&lt;Note&gt;())</span><span class="l">  <b>init</b> {</span><span class="l">    viewModelScope.launch {</span><span class="l">      notes.value = api.notes()</span><span class="l">    }</span><span class="l">  }</span><span class="l">}</span><span class="l"> </span><span class="l">@Composable</span><span class="l"><b>fun</b> StudyScreen(vm: StudyVM) {</span><span class="l">  <b>val</b> notes <b>by</b> vm.notes</span><span class="l">    .collectAsState()</span><span class="l">  LazyColumn {</span><span class="l">    items(notes) { NoteRow(it) }</span><span class="l">  }</span><span class="l">}</span></code></pre></div>
         <p class="merge__tag">Android</p>
       </div>
       <div class="merge__phone merge__phone--one" data-phone="one" aria-hidden="true">
@@ -450,7 +438,7 @@
       <dl class="facts">
         <div><dt>Scale</dt><dd>Hundreds of sites</dd></div>
         <div><dt>Work</dt><dd>Build · debug · deploy</dd></div>
-        <div><dt>Stack</dt><dd>Python, Selenium, Puppeteer</dd></div>
+        <div><dt>Stack</dt><dd>Python</dd></div>
       </dl>
     </div>
   </article>
@@ -532,7 +520,6 @@
       <li><button type="button" data-skill data-src="prof">Debugging</button></li>
       <li><button type="button" data-skill data-src="prof">Web scraping</button></li>
       <li><button type="button" data-skill data-src="prof">Python</button></li>
-      <li><button type="button" data-skill data-src="prof">Selenium · Puppeteer</button></li>
       <li><button type="button" data-skill data-src="shai">Bitbucket</button></li>
       <li><button type="button" data-skill data-src="edu">Software engineering</button></li>
     </ul>
@@ -579,6 +566,7 @@
       <a role="menuitem" href="https://www.linkedin.com/in/aahmadfaraz" target="_blank" rel="noopener">LinkedIn<small>/in/aahmadfaraz</small></a>
       <a role="menuitem" href="https://github.com/aahmadfaraz" target="_blank" rel="noopener">GitHub<small>@aahmadfaraz</small></a>
       <a role="menuitem" href="cv/">Recruiter mode<small>the one-minute version</small></a>
+      <a role="menuitem" href="beyond/">The 3D version<small>beyond the interface</small></a>
     </div>
   </div>
   <div class="ship__plain">
@@ -587,13 +575,14 @@
       <a href="https://www.linkedin.com/in/aahmadfaraz" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="https://github.com/aahmadfaraz" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="cv/">Recruiter mode <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="beyond/">The 3D version <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </p>
     <p class="ship__next">“Currently exploring AI, building things I'm not entirely sure what to call yet.”</p>
   </div>
   <footer class="foot">
     <p>© 2026 Ahmad Faraz · Dubai</p>
     <p>No frameworks, no build step: HTML, CSS and hand-written WebGL. <a href="https://github.com/aahmadfaraz/ahmad-faraz" target="_blank" rel="noopener">View source</a></p>
-    <p>Set in Instrument Serif, Roboto Flex and JetBrains Mono.</p>
+    <p>Set in Instrument Serif, Roboto Flex and JetBrains Mono. Also in <a href="beyond/">3D</a> and <a href="cv/">one page</a>.</p>
     <p class="foot__dev"><button type="button" class="foot__build" data-build-number>Build number 2026.11.27</button><span class="hint-fine"> · This page listens like <code>flutter run</code>. Press <kbd>h</kbd>.</span></p>
   </footer>
 </section>

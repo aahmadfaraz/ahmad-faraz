@@ -25,6 +25,7 @@ a:hover { color: var(--accent); }
 .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font: 500 13px "JetBrains Mono", monospace; }
 .top a { text-decoration: none; }
+.top__links { display: flex; gap: 18px; flex-wrap: wrap; }
 .top button { font: inherit; color: var(--bg); background: var(--fg); border: 0; border-radius: 999px; padding: 9px 14px; cursor: pointer; }
 header.id { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; margin: 44px 0 30px; }
 header.id img { width: 92px; height: 92px; border-radius: 30%; object-fit: cover; filter: grayscale(1); }
@@ -65,7 +66,7 @@ h2 { font: 500 12px "JetBrains Mono", monospace; letter-spacing: .14em; text-tra
 <body>
 <div class="wrap">
   <nav class="top" aria-label="Page">
-    <a href="../">← The full experience</a>
+    <span class="top__links"><a href="../">← The full experience</a><a href="../beyond/">The 3D version</a></span>
     <button type="button" onclick="window.print()">Save as PDF</button>
   </nav>
 
@@ -148,7 +149,7 @@ h2 { font: 500 12px "JetBrains Mono", monospace; letter-spacing: .14em; text-tra
     <p><b>Mobile</b>Flutter, Dart, iOS &amp; Android, native → Flutter rebuilds, responsive &amp; adaptive UI, Figma → Flutter</p>
     <p><b>AI</b>LLM integration (ChatGPT and others), AI agents &amp; workflows, real-time streaming UI</p>
     <p><b>Backend &amp; services</b>REST and real-time APIs, Firebase, Node · Express, Next.js, Stripe</p>
-    <p><b>Data</b>Web scraping, Python, Selenium, Puppeteer</p>
+    <p><b>Data</b>Web scraping, Python</p>
     <p><b>Engineering</b>Architecture (MVC, MVVM, feature-first), code review, debugging, Bitbucket</p>
     <p><b>Leadership</b>Leading a Flutter team, mentoring</p>
   </div>
@@ -159,7 +160,7 @@ h2 { font: 500 12px "JetBrains Mono", monospace; letter-spacing: .14em; text-tra
     <div><h3>Bachelor's of Software Engineering <span>· Islamia College University, Peshawar</span></h3></div>
   </article>
 
-  <p class="foot">This is the quick version. The full one is <a href="../">rendered from source</a>.</p>
+  <p class="foot">This is the quick version. The full one is <a href="../">rendered from source</a>, and there's a <a href="../beyond/">3D one</a> too.</p>
 </div>
 </body>
 </html>

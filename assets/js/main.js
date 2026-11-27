@@ -27,6 +27,11 @@ initShip($('#ship'));
 const revealIO = new IntersectionObserver((entries) => {
   entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); revealIO.unobserve(e.target); } });
 }, { rootMargin: '0px 0px -12% 0px' });
+document.querySelectorAll('.chapter, .project__head, .merge, .flow, .extract, .project__body, .shelf, .reviews, .ship__home, .ship__plain').forEach((el) => el.setAttribute('data-reveal', ''));
+document.querySelectorAll('.hl__item, .shelf__item, .review, .facts > div').forEach((el) => {
+  el.setAttribute('data-reveal', '');
+  el.style.setProperty('--rd', `${[...el.parentElement.children].indexOf(el) * 90}ms`);
+});
 document.querySelectorAll('[data-reveal]').forEach((el) => revealIO.observe(el));
 
 /* Section geometry, nav state, chrome theme */

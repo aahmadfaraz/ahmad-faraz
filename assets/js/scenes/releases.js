@@ -49,7 +49,7 @@ export function initReleases(section, { onTheme } = {}) {
     }
   });
 
-  let W = 0; let H = 0; let K = 4.2; let top = 0; let range = 1;
+  let W = 0; let H = 0; let K = 4.2; let HR = 0; let top = 0; let range = 1;
   let lastQ = -1; let theme = 'light';
 
   function layout() {
@@ -61,6 +61,8 @@ export function initReleases(section, { onTheme } = {}) {
     const hy = mobile ? H * 0.62 : H * 0.42;
     const C = { x: hx / (1 - 1 / K), y: hy / (1 - 1 / K) };
     const hr = Math.min(hw, hh) * 0.17;
+    HR = hr;
+    section.style.setProperty('--k', K);
     const outer = `M0 0H${W}V${H}H0Z`;
     const inner = roundedRect(hx, hy, hw, hh, hr);
     frames.forEach((f, i) => {
@@ -106,9 +108,14 @@ export function initReleases(section, { onTheme } = {}) {
     const active = Math.abs(q - Math.round(q)) < 0.22 ? Math.round(q) : -1;
     frames.forEach((fr, j) => {
       const d = q - j;
-      const hidden = d >= 0.999 || d < -2.4;
+      const hidden = d >= 0.999 || d < -3.4;
       fr.style.visibility = hidden ? 'hidden' : 'visible';
-      if (!hidden) fr.style.transform = `scale(${Math.pow(K, d).toFixed(5)})`;
+      if (!hidden) {
+        const sink = clamp(-d);
+        fr.style.transform = `scale(${Math.pow(K, d).toFixed(5)})`;
+        fr.style.clipPath = sink > 0 ? `inset(0 round ${(HR * K * sink).toFixed(2)}px)` : 'none';
+        fr.style.setProperty('--sink', sink.toFixed(3));
+      }
       fr.classList.toggle('is-active', j === active);
     });
     const t = frames[Math.min(S, Math.round(q))].dataset.theme || 'dark';

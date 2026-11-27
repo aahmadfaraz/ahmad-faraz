@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmad Faraz · Beyond the interface</title>
+<meta name="description" content="Ahmad Faraz, Senior Mobile Engineer (Flutter) in Dubai. Scroll through a phone screen taken apart, a career you can walk through, apps you can step inside, and skills wired to where they were used.">
+<link rel="canonical" href="https://aahmadfaraz.github.io/ahmad-faraz/beyond/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ahmad Faraz — beyond the interface">
+<meta property="og:description" content="Senior Mobile Engineer · Flutter · Dubai. One set of 1,200 blocks plays every scene.">
+<meta property="og:url" content="https://aahmadfaraz.github.io/ahmad-faraz/beyond/">
+<meta property="og:image" content="https://aahmadfaraz.github.io/ahmad-faraz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aahmadfaraz.github.io/ahmad-faraz/og.png">
+<meta name="theme-color" content="#0B0A09">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Roboto+Flex:opsz,wght@8..144,300..700&display=swap">
+<link rel="stylesheet" href="beyond.css">
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="bar__logo" href="#deconstruction" aria-label="Ahmad Faraz, back to the top">af<span>.</span></a>
+  <nav class="bar__nav" aria-label="Chapters">
+    <a href="#deconstruction" data-nav="0"><span>01</span> Deconstruction</a>
+    <a href="#journey" data-nav="1"><span>02</span> Journey</a>
+    <a href="#projects" data-nav="2"><span>03</span> Projects</a>
+    <a href="#mind" data-nav="3"><span>04</span> Skills</a>
+    <a href="#contact" data-nav="4"><span>05</span> Contact</a>
+  </nav>
+  <a class="bar__cv" href="../cv/">Recruiter mode</a>
+</header>
+
+<canvas class="stage" aria-hidden="true"></canvas>
+<canvas class="wires" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<main id="main">
+
+<!-- 01 · Deconstruction -->
+<section id="deconstruction" class="ch ch--pin" data-ch="0" style="--len:420vh" aria-labelledby="hero-title">
+  <div class="pin">
+    <div class="hero" data-hero>
+      <p class="kicker">Beyond the interface</p>
+      <h1 id="hero-title">Ahmad Faraz</h1>
+      <p class="hero__role">Senior Mobile Engineer · Flutter · Dubai</p>
+      <p class="hero__line">Every app is a magic trick. Scroll down and I'll <em>spoil one.</em></p>
+      <p class="hero__cue" aria-hidden="true"><span></span>Scroll</p>
+    </div>
+    <img class="still still--phone" src="../assets/img/schoolhack/1.webp" alt="School Hack's home screen: Andy, the AI study companion" width="600" height="1304">
+    <div class="cap cap--top cap--narrow" data-cap="0">
+      <p class="kicker"><span>01</span> Deconstruction</p>
+      <h2>Every pixel has <em>a paper trail.</em></h2>
+      <p>This is School Hack's home screen, which I rebuilt in Flutter. Underneath it: the layers Flutter goes through to paint it, every single frame.</p>
+      <p class="fine">The screen is real. The layers are a diagram, not the app's actual widget tree.</p>
+    </div>
+    <ol class="layers" aria-label="The layers of a Flutter screen">
+      <li data-layer="0"><b>Pixels</b><span>The part everyone screenshots.</span></li>
+      <li data-layer="1"><b>Layer tree</b><span>What the GPU stacks up.</span></li>
+      <li data-layer="2"><b>RenderObjects</b><span>Where every box gets measured.</span></li>
+      <li data-layer="3"><b>Element tree</b><span>Flutter's memory between frames.</span></li>
+      <li data-layer="4"><b>Widgets</b><span>The part I actually type.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 02 · Inside the engineer's mind -->
+<section id="journey" class="ch ch--pin" data-ch="1" style="--len:700vh" aria-labelledby="journey-title">
+  <div class="pin">
+    <div class="cap cap--top" data-cap="1">
+      <p class="kicker"><span>02</span> Inside the engineer's mind</p>
+      <h2 id="journey-title">Every job was a major version. <em>Walk the changelog.</em></h2>
+    </div>
+    <div class="gates" aria-hidden="true">
+      <span class="gate" data-gate="0">v0.1</span>
+      <span class="gate" data-gate="1">v1.0</span>
+      <span class="gate" data-gate="2">v2.0</span>
+      <span class="gate" data-gate="3">v3.0</span>
+      <span class="gate" data-gate="4">v4.0</span>
+      <span class="gate" data-gate="5">next</span>
+    </div>
+    <ol class="eras">
+      <li class="era" data-era="0">
+        <p class="era__v">v0.1 · 2016 → 2020</p>
+        <h3>Islamia College University</h3>
+        <p class="era__role">Bachelor's of Software Engineering · Peshawar</p>
+        <ul><li><i>init</i>Bachelor's of Software Engineering.</li><li><i>note</i>The first commit. Everything after this builds on it.</li></ul>
+      </li>
+      <li class="era" data-era="1">
+        <p class="era__v">v1.0 · Feb 2021 → Sep 2022</p>
+        <h3>Profecia Links Consulting</h3>
+        <p class="era__role">Software Engineer (L2)</p>
+        <ul><li><i>added</i>Extractors for hundreds of large e-commerce websites.</li><li><i>fixed</i>The ones that broke. Then made them faster and more reliable.</li><li><i>added</i>Flutter: features, UI/UX, cross-platform work. This one stuck.</li></ul>
+      </li>
+      <li class="era" data-era="2">
+        <p class="era__v">v2.0 · Jan 2023 → Aug 2023</p>
+        <h3>Extendztech LLC</h3>
+        <p class="era__role">Full Stack Flutter Developer · Pakistan</p>
+        <ul><li><i>added</i>High-performance Flutter apps for Android and iOS.</li><li><i>added</i>ChatGPT-powered apps with conversational features.</li><li><i>improved</i>RESTful and real-time APIs; responsive, adaptive UIs.</li></ul>
+      </li>
+      <li class="era" data-era="3">
+        <p class="era__v">v3.0 → v3.5 · Aug 2023 → Aug 2024</p>
+        <h3>Webrange Solutions</h3>
+        <p class="era__role">Senior Flutter Developer → Flutter Team Lead (from Feb 2024)</p>
+        <ul><li><i>promoted</i>Senior Flutter Developer → Flutter Team Lead.</li><li><i>added</i>Code reviews, architecture discussions, mentoring.</li><li><i>kept</i>Quality and performance at or above what clients expected.</li></ul>
+      </li>
+      <li class="era" data-era="4">
+        <p class="era__v">v4.0 · Jun 2024 → now</p>
+        <h3>School Hack.AI</h3>
+        <p class="era__role">Senior Flutter Developer · Dubai</p>
+        <ul><li><i>breaking</i>Rebuilt School Hack from scratch in Flutter. The Swift and Kotlin apps: retired. 3M+ combined downloads.</li><li><i>added</i>The OnDemand mobile app, and it keeps evolving.</li><li><i>beta</i>Learning how LLMs work under the hood.</li></ul>
+      </li>
+    </ol>
+    <ol class="rail" aria-hidden="true">
+      <li data-rail="0">v0.1</li><li data-rail="1">v1.0</li><li data-rail="2">v2.0</li><li data-rail="3">v3.0</li><li data-rail="4">v4.0</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 03 · Living projects -->
+<section id="projects" class="ch ch--flow" data-ch="2" aria-labelledby="projects-title">
+  <header class="ch3__head">
+    <p class="kicker"><span>03</span> Living projects</p>
+    <h2 id="projects-title">Shipped, not mocked up. <em>Step inside one.</em></h2>
+    <p>Each stack is an app pulled apart into its screens. Open one: they're real screenshots, and they swipe.</p>
+  </header>
+  <div class="towers">
+    <article class="tower" data-project="schoolhack" data-gallery="schoolhack">
+      <button class="tower__hit" type="button" aria-haspopup="dialog">
+        <span class="tower__stack" aria-hidden="true">
+          <span class="tower__base"></span>
+          <span class="tower__layer" style="--i:2"><img src="../assets/img/schoolhack/5.webp" alt="" loading="lazy"></span>
+          <span class="tower__layer" style="--i:1"><img src="../assets/img/schoolhack/3.webp" alt="" loading="lazy"></span>
+          <span class="tower__layer" style="--i:0"><img src="../assets/img/schoolhack/1.webp" alt="" loading="lazy"></span>
+        </span>
+        <span class="tower__name">School Hack</span>
+        <span class="tower__meta">AI study app · iOS &amp; Android · 3M+ downloads</span>
+        <span class="tower__go">Step inside</span>
+      </button>
+      <div class="tower__info">
+        <p class="kicker">School Hack · iOS &amp; Android · AI study companion</p>
+        <h3>Two native apps walked in. <em>One Flutter app walked out.</em></h3>
+        <p>School Hack is an AI study app built around Andy, its AI companion. You can chat with Andy or talk to him by voice, turn your documents and recordings into quizzes, flashcards and podcasts, challenge friends in live quiz rooms, and study in groups.</p>
+        <p>I rebuilt it from the ground up in Flutter, replacing the original native Swift and Kotlin apps with one codebase, and the rebuild brought better performance, stronger academic tools and smarter automation.</p>
+        <dl class="facts"><div><dt>Downloads</dt><dd>3M+ combined</dd></div><div><dt>Codebases</dt><dd>2 → 1</dd></div><div><dt>Retired</dt><dd>Swift + Kotlin</dd></div><div><dt>Runs on</dt><dd>Phones &amp; tablets</dd></div></dl>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.meets.schoolhack" target="_blank" rel="noopener">Google Play ↗</a><a href="https://apps.apple.com/us/app/school-hack/id1667172863" target="_blank" rel="noopener">App Store ↗</a></p>
+      </div>
+    </article>
+    <article class="tower" data-project="ondemand" data-gallery="ondemand">
+      <button class="tower__hit" type="button" aria-haspopup="dialog">
+        <span class="tower__stack" aria-hidden="true">
+          <span class="tower__base"></span>
+          <span class="tower__layer" style="--i:2"><img src="../assets/img/ondemand/6.webp" alt="" loading="lazy"></span>
+          <span class="tower__layer" style="--i:1"><img src="../assets/img/ondemand/4.webp" alt="" loading="lazy"></span>
+          <span class="tower__layer" style="--i:0"><img src="../assets/img/ondemand/1.webp" alt="" loading="lazy"></span>
+        </span>
+        <span class="tower__name">OnDemand</span>
+        <span class="tower__meta">AI workspace · iOS &amp; Android</span>
+        <span class="tower__go">Step inside</span>
+      </button>
+      <div class="tower__info">
+        <p class="kicker">OnDemand · iOS &amp; Android · AI workspace</p>
+        <h3>A whole AI team, <em>in your pocket.</em></h3>
+        <p>OnDemand puts a full AI workspace on your phone: pick from several frontier models and set how hard they think, subscribe to agents, connect tools like Notion, Vercel and Hugging Face, run multi-step agent flows with live status, and ask questions about your own documents. In English or Arabic, right to left.</p>
+        <p>I built, and keep evolving, the mobile app for On-Demand.io. My job is to bring the platform's AI ecosystem, agents and workflows together in one mobile experience: real-time streaming responses, visible reasoning, flows that pause for your input and pick up where they left off.</p>
+        <dl class="facts"><div><dt>Chat</dt><dd>Streaming, multi-model</dd></div><div><dt>Thinking</dt><dd>Low, medium or high</dd></div><div><dt>Agents</dt><dd>Marketplace + plugins</dd></div><div><dt>Tools</dt><dd>Notion, Vercel, Hugging Face</dd></div><div><dt>Flows</dt><dd>Live status, resumable</dd></div><div><dt>Speaks</dt><dd>English + Arabic (RTL)</dd></div></dl>
+        <p class="links"><a href="https://play.google.com/store/apps/details?id=com.airev.ondemandmobile" target="_blank" rel="noopener">Google Play ↗</a><a href="https://apps.apple.com/us/app/ondemand-mobile/id6789488303" target="_blank" rel="noopener">App Store ↗</a></p>
+      </div>
+    </article>
+    <article class="tower" data-project="apps" data-gallery="paraiso eduverse truedar">
+      <button class="tower__hit" type="button" aria-haspopup="dialog">
+        <span class="tower__stack" aria-hidden="true">
+          <span class="tower__base"></span>
+          <span class="tower__layer" style="--i:2"><img src="../assets/img/truedar/3.webp" alt="" loading="lazy"></span>
+          <span class="tower__layer" style="--i:1"><img src="../assets/img/eduverse/2.webp" alt="" loading="lazy"></span>
+          <span class="tower__layer" style="--i:0"><img src="../assets/img/paraiso/1.webp" alt="" loading="lazy"></span>
+        </span>
+        <span class="tower__name">Client apps</span>
+        <span class="tower__meta">Paraiso · Eduverse · TrueDar · 2023 → 2024</span>
+        <span class="tower__go">Step inside</span>
+      </button>
+      <div class="tower__info">
+        <p class="kicker">Client apps · 2023 → 2024</p>
+        <h3>Built for clients. <em>Reviewed by them, too.</em></h3>
+        <p><b>Paraiso</b> (2023): a click-and-collect app for student dining: savings and culinary discovery. Flutter · Firebase.</p>
+        <p><b>Eduverse</b> (2023): an online education platform: courses, teachers, live meetings. Flutter · Firebase.</p>
+        <p><b>TrueDar</b> (2024): property search in the UAE, rooted in Emirati heritage. Flutter · Firebase · Node · Express · Next.js · Stripe.</p>
+        <blockquote class="quote"><p>“very skillfull, attention to details, quick response. highly recommended.”</p><footer>Elyas R, client review</footer></blockquote>
+      </div>
+    </article>
+    <article class="tower tower--code" data-project="extractors">
+      <button class="tower__hit" type="button" aria-haspopup="dialog">
+        <span class="tower__stack" aria-hidden="true">
+          <span class="tower__base"></span>
+          <span class="tower__layer tower__layer--code" style="--i:2"><code>&lt;div class="p-price"&gt;&lt;span&gt;AED 249&lt;/span&gt;…</code></span>
+          <span class="tower__layer tower__layer--code" style="--i:1"><code>&lt;h1 itemprop="name"&gt;Trail Runner 2&lt;/h1&gt;…</code></span>
+          <span class="tower__layer tower__layer--code tower__layer--json" style="--i:0"><code>{<br>&nbsp;"name": "Trail Runner 2",<br>&nbsp;"price": 249,<br>&nbsp;"currency": "AED"<br>}</code></span>
+        </span>
+        <span class="tower__name">Extractors</span>
+        <span class="tower__meta">Profecia Links · 2021 → 2022</span>
+        <span class="tower__go">Step inside</span>
+      </button>
+      <div class="tower__info">
+        <p class="kicker">Data extraction · Profecia Links · 2021 → 2022</p>
+        <h3>Hundreds of storefronts. <em>One clean schema.</em></h3>
+        <p>As an L2 engineer I built and maintained extractors that scraped hundreds of large e-commerce websites. Each one had its own markup, quirks and ways of breaking. I diagnosed the failures, made the extractors faster and more reliable, and deployed new ones to keep collection flowing.</p>
+        <dl class="facts"><div><dt>Scale</dt><dd>Hundreds of sites</dd></div><div><dt>Job</dt><dd>Build · debug · deploy</dd></div><div><dt>Language</dt><dd>Python</dd></div><div><dt>Nemesis</dt><dd>Markup that changes without warning</dd></div></dl>
+        <p class="fine">The markup on the stack is illustrative, not a real store.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 04 · The interconnected mind -->
+<section id="mind" class="ch ch--pin" data-ch="3" style="--len:360vh" aria-labelledby="mind-title">
+  <div class="pin" data-orbit>
+    <div class="cap cap--top" data-cap="3">
+      <p class="kicker"><span>04</span> The interconnected mind</p>
+      <h2 id="mind-title">Skills in orbit, <em>wired to where they were used.</em></h2>
+      <p class="cap__hint">Keep scrolling to land on each world. Drag to spin the system.</p>
+    </div>
+    <div class="worlds" role="group" aria-label="Skill worlds">
+      <button type="button" class="world" data-world="0" aria-pressed="false" style="--c:#62A8FF"><i></i>Flutter</button>
+      <button type="button" class="world" data-world="1" aria-pressed="false" style="--c:#A98BFF"><i></i>AI</button>
+      <button type="button" class="world" data-world="2" aria-pressed="false" style="--c:#4FD8B6"><i></i>Real-time &amp; voice</button>
+      <button type="button" class="world" data-world="3" aria-pressed="false" style="--c:#FFB54D"><i></i>Shipping</button>
+      <button type="button" class="world" data-world="4" aria-pressed="false" style="--c:#FF7A86"><i></i>Backend &amp; data</button>
+      <button type="button" class="world" data-world="5" aria-pressed="false" style="--c:#EBD3A6"><i></i>People</button>
+    </div>
+    <div class="moons" aria-hidden="true"></div>
+    <div class="nodes" aria-hidden="true">
+      <span class="node" data-node="0"><b>2016</b>Islamia College</span>
+      <span class="node" data-node="1"><b>2021</b>Profecia Links</span>
+      <span class="node" data-node="2"><b>2023</b>Extendztech</span>
+      <span class="node" data-node="3"><b>2023</b>Webrange</span>
+      <span class="node" data-node="4"><b>2024</b>School Hack.AI</span>
+      <span class="node" data-node="5"><b>apps</b>Client apps</span>
+    </div>
+    <ol class="wrail" aria-hidden="true">
+      <li><button type="button" tabindex="-1" data-wrail="0" style="--c:#62A8FF">Flutter</button></li>
+      <li><button type="button" tabindex="-1" data-wrail="1" style="--c:#A98BFF">AI</button></li>
+      <li><button type="button" tabindex="-1" data-wrail="2" style="--c:#4FD8B6">Real-time &amp; voice</button></li>
+      <li><button type="button" tabindex="-1" data-wrail="3" style="--c:#FFB54D">Shipping</button></li>
+      <li><button type="button" tabindex="-1" data-wrail="4" style="--c:#FF7A86">Backend &amp; data</button></li>
+      <li><button type="button" tabindex="-1" data-wrail="5" style="--c:#EBD3A6">People</button></li>
+    </ol>
+    <div class="readout" aria-live="polite">
+      <div class="info" data-info="0" data-src="1 2 3 4 5" style="--c:#62A8FF">
+        <p class="kicker">01 / 06 · Flutter</p>
+        <h3>The home planet.</h3>
+        <p class="info__line">Strong gravity. Every job since 2021 has orbited it.</p>
+        <ul class="info__skills"><li>Dart</li><li>Riverpod + hooks</li><li>Dio</li><li>fpdart</li><li>Responsive &amp; adaptive UI</li><li>English + Arabic (RTL)</li><li>Rive &amp; Lottie</li><li>Charts</li><li>Figma → Flutter</li><li>Native → Flutter rebuilds</li></ul>
+        <p class="info__where">Every job since Profecia Links, plus client apps. The libraries are what ships in School Hack and OnDemand today.</p>
+      </div>
+      <div class="info" data-info="1" data-src="2 4" style="--c:#A98BFF">
+        <p class="kicker">02 / 06 · AI</p>
+        <h3>Where models meet thumbs.</h3>
+        <p class="info__line">Making LLMs feel instant on a phone, and figuring out what's under the hood.</p>
+        <ul class="info__skills"><li>LLM integration</li><li>Streaming replies</li><li>Visible reasoning</li><li>Multi-model chat</li><li>Agent workflows</li><li>Chat with your docs</li><li>Markdown rendering</li><li>LLMs under the hood</li></ul>
+        <p class="info__where">ChatGPT-powered apps at Extendztech; School Hack and OnDemand at School Hack.AI.</p>
+      </div>
+      <div class="info" data-info="2" data-src="2 4" style="--c:#4FD8B6">
+        <p class="kicker">03 / 06 · Real-time &amp; voice</p>
+        <h3>Live, and out loud.</h3>
+        <p class="info__line">For when pull-to-refresh is too slow.</p>
+        <ul class="info__skills"><li>WebSockets</li><li>Pusher</li><li>WebRTC</li><li>Voice chat</li><li>Audio recording</li><li>Text-to-speech</li><li>Live quiz rooms</li><li>Push notifications</li></ul>
+        <p class="info__where">Real-time APIs at Extendztech; live voice and quiz battles in School Hack.</p>
+      </div>
+      <div class="info" data-info="3" data-src="4" style="--c:#FFB54D">
+        <p class="kicker">04 / 06 · Shipping</p>
+        <h3>Store-ready.</h3>
+        <p class="info__line">The unglamorous half: getting paid, signed in, measured, and told when something breaks.</p>
+        <ul class="info__skills"><li>In-app purchases</li><li>Sign in with Apple</li><li>Google Sign-In</li><li>Crashlytics</li><li>Analytics</li><li>Performance monitoring</li><li>Remote Config</li><li>PostHog</li><li>In-app review</li><li>Tests with Mocktail</li></ul>
+        <p class="info__where">What keeps School Hack and OnDemand in the stores, at School Hack.AI.</p>
+      </div>
+      <div class="info" data-info="4" data-src="1 2 5" style="--c:#FF7A86">
+        <p class="kicker">05 / 06 · Backend &amp; data</p>
+        <h3>The other side of the API.</h3>
+        <p class="info__line">Servers, scrapers, and everything a phone talks to.</p>
+        <ul class="info__skills"><li>REST &amp; real-time APIs</li><li>Firebase</li><li>Node · Express</li><li>Next.js</li><li>Stripe</li><li>Python</li><li>Web scraping at scale</li><li>Debugging extractors</li></ul>
+        <p class="info__where">Extractors at Profecia Links, APIs at Extendztech, Node, Next.js and Stripe in client apps.</p>
+      </div>
+      <div class="info" data-info="5" data-src="0 3 4" style="--c:#EBD3A6">
+        <p class="kicker">06 / 06 · People</p>
+        <h3>Humans, mostly.</h3>
+        <p class="info__line">Code review, mentoring, and the occasional architecture debate.</p>
+        <ul class="info__skills"><li>Leading a Flutter team</li><li>Mentoring</li><li>Code review</li><li>Architecture: MVC · MVVM · feature-first</li><li>Bitbucket</li><li>Software engineering degree</li></ul>
+        <p class="info__where">Team lead at Webrange; Bitbucket at School Hack.AI; the degree from Islamia College University.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · Reconstruction -->
+<section id="contact" class="ch ch--pin" data-ch="4" style="--len:360vh" aria-labelledby="contact-title">
+  <div class="pin">
+    <div class="cap cap--top" data-cap="4">
+      <p class="kicker"><span>05</span> Reconstruction</p>
+      <h2>The hard part: <em>putting it back together.</em></h2>
+    </div>
+    <p class="count" aria-hidden="true"><span data-count="0">3</span><span data-count="1">2</span><span data-count="2">1</span><span data-count="3"><em>Liftoff.</em></span></p>
+    <div class="cta" data-cta>
+      <h2 id="contact-title">Let's ship <em>the next version.</em></h2>
+      <p>Taking things apart is the easy half. Putting them back together and getting them off the ground: that's the job.</p>
+      <ul class="cta__links">
+        <li><a href="mailto:afarazdev@gmail.com"><span>Email</span>afarazdev@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/aahmadfaraz" target="_blank" rel="noopener"><span>LinkedIn</span>/in/aahmadfaraz ↗</a></li>
+        <li><a href="https://github.com/aahmadfaraz" target="_blank" rel="noopener"><span>GitHub</span>@aahmadfaraz ↗</a></li>
+        <li><a href="../cv/"><span>Recruiter mode</span>The no-scroll version →</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Hand-built in WebGL2, zero libraries. The same 1,200 blocks play every scene.</p>
+  <p>Other versions: <a href="../">The classic site</a> · <a href="../cv/">Recruiter mode</a></p>
+</footer>
+
+<dialog class="room" aria-labelledby="room-title">
+  <div class="room__inner">
+    <button class="room__close" type="button" data-close aria-label="Close">×</button>
+    <div class="room__device" data-device>
+      <div class="room__phone">
+        <img data-shot alt="">
+        <button class="room__tap room__tap--prev" type="button" data-prev aria-label="Previous screen"></button>
+        <button class="room__tap room__tap--next" type="button" data-next aria-label="Next screen"></button>
+      </div>
+      <p class="room__caption" data-caption aria-live="polite"></p>
+      <div class="room__dots" data-dots></div>
+    </div>
+    <div class="room__info" data-info-slot></div>
+  </div>
+</dialog>
+
+<script type="module" src="beyond.js"></script>
+</body>
+</html>
