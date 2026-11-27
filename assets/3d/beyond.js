@@ -1,6 +1,6 @@
 import { createRenderer, perspective, lookAt, multiply } from './gl.js';
 import * as S from './scenes.js';
-import { GALLERIES } from '../assets/js/data.js';
+import { GALLERIES } from '../js/data.js';
 
 const root = document.documentElement;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -61,13 +61,13 @@ function project(p) {
 /* textures */
 const shot = new Image();
 shot.decoding = 'async';
-shot.src = '../assets/img/schoolhack/1.webp';
+shot.src = new URL('../img/schoolhack/1.webp', import.meta.url).href;
 shot.decode?.().then(() => R?.setTexture(0, shot)).catch(() => { shot.onload = () => R?.setTexture(0, shot); });
 
 async function portholeTexture() {
   const c = document.createElement('canvas'); c.width = c.height = 512;
   const x = c.getContext('2d');
-  const avatar = new Image(); avatar.src = '../assets/img/ahmad.webp';
+  const avatar = new Image(); avatar.src = new URL('../img/ahmad.webp', import.meta.url).href;
   try { await avatar.decode(); } catch {}
   x.fillStyle = '#B9AE9E'; x.fillRect(0, 0, 512, 512);
   x.fillStyle = '#E8551F'; x.beginPath(); x.arc(256, 256, 246, 0, Math.PI * 2); x.fill();
@@ -101,6 +101,7 @@ const wrailEls = $$('[data-wrail]');
 const wrail = $('.wrail');
 const readout = $('.readout');
 const cta = $('[data-cta]');
+const pcard = $('[data-pcard]');
 const countEls = $$('[data-count]');
 const COUNT = [[0.34, 0.4], [0.4, 0.46], [0.46, 0.52], [0.52, 0.62]];
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
@@ -215,7 +216,13 @@ function updateDOM(st, cam) {
     if (o > 0) el.style.transform = `translateY(-50%) scale(${(1 + 0.3 * (1 - smooth(a, a + 0.035, q))).toFixed(3)})`;
   });
   setO(cta, k === 4 ? smooth(0.74, 0.86, q) : 0);
-  cta.style.pointerEvents = k === 4 && q > 0.76 ? 'auto' : 'none';
+  const pcO = k === 4 ? smooth(0.72, 0.86, q) : 0;
+  setO(pcard, pcO);
+  pcard.style.pointerEvents = k === 4 && q > 0.76 ? 'auto' : 'none';
+  if (pcO > 0) {
+    const p = project(S.anchors.pad);
+    if (p) pcard.style.transform = `translate3d(${p[0].toFixed(1)}px, ${p[1].toFixed(1)}px, 0) translate(-50%, calc(-100% + ${((1 - pcO) * 46).toFixed(1)}px))`;
+  }
 
   navLinks.forEach((a, i) => a.setAttribute('aria-current', String(i === k)));
 }
@@ -301,7 +308,7 @@ function show(i) {
   if (!gallery.length) return;
   gi = (i + gallery.length) % gallery.length;
   const s = gallery[gi];
-  shotEl.src = `../${s.src}`; shotEl.alt = s.alt; capEl.textContent = s.alt;
+  shotEl.src = s.src; shotEl.alt = s.alt; capEl.textContent = s.alt;
   $$('button', dotsEl).forEach((d, j) => d.setAttribute('aria-current', String(j === gi)));
 }
 $$('.tower').forEach((t) => {

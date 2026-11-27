@@ -29,6 +29,7 @@ em { font-style: italic; }
 .bar__nav a[aria-current="true"] { color: var(--fg); background: var(--line); }
 .bar__cv { font: 500 12px/1 var(--mono); text-decoration: none; padding: 11px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
 .bar__cv:hover { border-color: var(--signal); }
+.bar__end { display: flex; gap: 8px; }
 
 .stage, .wires { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
 .stage { z-index: 0; transition: opacity .35s; }
@@ -200,7 +201,19 @@ html.js:not(.nogl) .info__skills { position: absolute; width: 1px; height: 1px; 
 .count span { position: absolute; left: 0; top: 0; transform: translateY(-50%); transform-origin: 0 50%; white-space: nowrap; text-shadow: 0 0 60px rgba(255,90,38,.35); }
 .count em { color: var(--signal); font-size: .62em; }
 html.js:not(.nogl) .count span { opacity: 0; }
+.pcard { width: 340px; padding: 18px; border-radius: 24px; background: rgba(18,15,13,.74); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,90,38,.3); box-shadow: 0 30px 70px rgba(0,0,0,.5), 0 0 90px rgba(255,90,38,.14); }
+html.js:not(.nogl) .pcard { position: absolute; left: 0; top: 0; opacity: 0; will-change: transform, opacity; }
+.pcard__kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font: 500 11px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--signal); }
+.pcard__kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 10px var(--signal); animation: blink 1.6s ease-in-out infinite; }
+@keyframes blink { 50% { opacity: .25; } }
+.pcard__head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.pcard__head img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,90,38,.55); }
+.pcard__head p { margin: 0; display: grid; gap: 2px; }
+.pcard__head b { font: 400 27px/1.05 var(--serif); font-weight: 400; }
+.pcard__head span { font: 400 11.5px/1.4 var(--mono); color: var(--mut); }
+.pcard .cta__links a { background: rgba(243,235,223,.03); backdrop-filter: none; -webkit-backdrop-filter: none; }
 html.no-js .count, html.nogl .count { display: none; }
+html.no-js .pcard, html.nogl .pcard { margin: 0 var(--gut) 60px; }
 .cta { position: absolute; left: var(--gut); top: 50%; transform: translateY(-50%); max-width: 470px; }
 .cta h2 { font: 400 clamp(48px, 5.6vw, 86px)/.95 var(--serif); letter-spacing: -.02em; margin: 0 0 22px; }
 .cta h2 em { color: var(--signal); }
@@ -270,13 +283,20 @@ html.no-js .rail, html.nogl .rail { display: none; }
   .era li { grid-template-columns: 64px 1fr; gap: 8px; }
   .facts dd { font-size: 19px; }
   .cta { top: auto; bottom: 22px; transform: none; right: var(--gut); max-width: none; }
-  .cta h2 { font-size: 44px; margin-bottom: 16px; }
+  .cta h2 { font-size: 40px; margin-bottom: 0; }
+  .pcard { width: min(330px, calc(100vw - 40px)); padding: 14px; border-radius: 20px; }
+  .pcard__head { margin-bottom: 12px; }
+  .pcard__head img { width: 46px; height: 46px; }
+  .pcard__head b { font-size: 23px; }
+  .bar__end .bar__cv { padding: 9px 11px; }
+  .bar__end .m-hide { display: none; }
   .cta p { display: none; }
   .count { top: 22vh; font-size: 110px; }
   .cta__links a { padding: 12px 14px; font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero__cue span { animation: none; }
+  .pcard__kicker::before { animation: none; }
   .room[open], .room[open] .room__phone { animation: none; }
   .tower__stack, .tower__layer { transition: none; }
 }

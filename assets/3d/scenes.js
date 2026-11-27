@@ -23,7 +23,7 @@ for (let i = 0; i < NT; i++) {
   UV.set([c / COLS, (1 - crop) / 2 + (r * crop) / ROWS, 1 / COLS, crop / ROWS], i * 4);
 }
 
-export const anchors = { layers: [], gates: [], planets: [], nodes: [], moons: [], glow: [0, 0, 0] };
+export const anchors = { layers: [], gates: [], planets: [], nodes: [], moons: [], pad: [0, 0, 0], glow: [0, 0, 0] };
 
 let B;
 const P = (i, x, y, z) => { const o = i * 16; B[o] = x; B[o + 1] = y; B[o + 2] = z; };
@@ -450,6 +450,7 @@ function f5(q, t, v) {
     C(j, c[0], c[1], c[2], glow); M(j, 0, 0, -0.22);
   });
   const padTop = O[1] - 2.5 * VX;
+  anchors.pad = [O[0], padTop, O[2]];
   for (let k = 0; k < NPAD; k++) {
     const i = PAD0 + k, ra = RND[i * 4], rb = RND[i * 4 + 1];
     const gx = (k % 7) - 3, gz = ((k / 7) | 0) - 3;
@@ -506,8 +507,7 @@ function f5(q, t, v) {
 
 function cam5(q, t, v) {
   const O = rocketAt(v), L = launch(q, v);
-  const follow = Math.min(L.h, v.mobile ? 6 : 6.5) * 0.8;
-  const tgt = [O[0], O[1] + (v.mobile ? 4.2 : 4.4) + follow, 0];
+  const tgt = [O[0], O[1] + (v.mobile ? 4.2 : 4.4), 0];
   const tt = v.reduced ? 0 : t;
   return orbitCam(tgt, -0.25 + Math.sin(tt * 0.15) * 0.03, -0.05, v.mobile ? 34 : 21, v.mobile ? 0 : 0.17, v.mobile ? 0.02 : 0, 35, v.aspect);
 }

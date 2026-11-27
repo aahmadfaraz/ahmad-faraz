@@ -1,12 +1,12 @@
 {
-  "name": "Ahmad Faraz — rendered from source",
+  "name": "Ahmad Faraz",
   "short_name": "Ahmad Faraz",
   "description": "Senior Mobile Engineer · Flutter · Dubai",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#EDEAE3",
-  "theme_color": "#EDEAE3",
+  "background_color": "#0B0A09",
+  "theme_color": "#0B0A09",
   "icons": [
     { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
     { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }

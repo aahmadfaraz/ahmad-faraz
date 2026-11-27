@@ -1,4 +1,4 @@
-const shots = (dir, alts) => alts.map((alt, i) => ({ src: `assets/img/${dir}/${i + 1}.webp`, alt }));
+const shots = (dir, alts) => alts.map((alt, i) => ({ src: new URL(`../img/${dir}/${i + 1}.webp`, import.meta.url).href, alt }));
 
 export const GALLERIES = {
   schoolhack: {

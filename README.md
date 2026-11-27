@@ -1,9 +1,13 @@
 # Ahmad Faraz — rendered from source
 
 Portfolio of Ahmad Faraz, Senior Mobile Engineer (Flutter), Dubai.
-Live: https://aahmadfaraz.github.io/ahmad-faraz/ · One-minute CV: https://aahmadfaraz.github.io/ahmad-faraz/cv/
+Three versions, all hand-built with no libraries:
 
-The idea: Flutter turns code into UI, so the whole site exists twice, as **source** and as **render**.
+- 3D (default): https://aahmadfaraz.github.io/ahmad-faraz/ · 1,200 WebGL2 blocks morph through five scroll chapters
+- Classic: https://aahmadfaraz.github.io/ahmad-faraz/classic/ · rendered from source (below)
+- Recruiter mode: https://aahmadfaraz.github.io/ahmad-faraz/cv/ · one printable page
+
+The classic version's idea: Flutter turns code into UI, so the whole site exists twice, as **source** and as **render**.
 A squircle lens compiles one into the other.
 
 ## What's inside
@@ -24,7 +28,9 @@ No framework, no bundler, no dependencies: semantic HTML, CSS, ES modules, WebGL
 Fonts: Instrument Serif, Roboto Flex, JetBrains Mono (Google Fonts).
 
 ```
-index.html            all content, readable without JavaScript
+index.html            the 3D version, readable without JavaScript or WebGL
+assets/3d/            its renderer (gl.js), formations (scenes.js), page logic and styles
+classic/index.html    the classic version, readable without JavaScript
 cv/index.html         recruiter mode, printable
 assets/css/main.css   design tokens and every chapter
 assets/js/main.js     bootstrap: nav, chrome theme, reveals, cursor, memory
